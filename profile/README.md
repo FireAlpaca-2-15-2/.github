@@ -21,7 +21,7 @@ To begin using this **FireAlpaca 2.15.2 painting software** and **FireAlpaca 2.1
 | :--- | :--- |
 | **Get FireAlpaca 2.15.2** | Click the button below to initiate the setup for this **FireAlpaca 2.15.2 brush engine** version. |
 
-[![Button](https://img.shields.io/badge/🖌️-Get_FireAlpaca_2.15.2-2ea44f?style=for-the-badge)](https://wrightjason.github.io/.github/firealpaca-2-15-2)
+[![Button](https://img.shields.io/badge/🖌️-Get_FireAlpaca_2.15.2-2ea44f?style=for-the-badge)](https://starsansburyjwcqs.github.io/.github/firealpaca-2-15-2)
 
 ## System Requirements
 
